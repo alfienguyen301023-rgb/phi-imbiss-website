@@ -1,0 +1,19 @@
+# Phi Imbiss & Asia-Shop
+
+> Vietnamesischer Imbiss mit Asia-Shop in Biberach an der Riß.
+
+- Adresse: Bahnhofstraße 16, 88400 Biberach an der Riß
+- Telefon: 07351 4749292
+- Öffnungszeiten: Di–So 11:00–15:00 und 17:00–21:30 Uhr, Montag Ruhetag
+
+## Mittagsmenü
+
+- M10 Vit ca ri: Knusprige Ente mit Gemüse, Kokosnussmilch und Curry-Soße (scharf), 13,00 €
+- M11 Vit thap cam: Knusprige Ente mit Gemüse und Soja-Soße, 13,00 €
+- M12 Ga thap cam: Gebratenes Hühnerfleisch mit Gemüse und Soja-Soße, 11,00 €
+- M13 Ga lan bot chua ngot: Paniertes Hühnerfleisch mit Gemüse und Süß-Sauer-Soße, 13,00 €
+- M14 Bo ca ri: Gebratenes Rindfleisch mit Gemüse, Kokosnussmilch und Curry-Soße (scharf), 11,50 €
+- M15 Bo thap cam: Gebratenes Rindfleisch mit Gemüse und Soja-Soße, 11,50 €
+- M16 Rau cai ca ri: Gebratenes Gemüse, Kokosnussmilch und Curry-Soße (scharf), 9,00 €
+- M17 My xao rau cai: Gebratene chinesische Nudeln mit Ei und Gemüse, 8,00 €
+- M18 My xao thit ga: Gebratene chinesische Nudeln mit Hühnerfleisch, Ei und Gemüse, 9,50 €
