@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alfienguyen301023-rgb.github.io/phi-imbiss-website/sitemap.xml
+Sitemap: https://phi-imbiss-biberach.github.io/phi-imbiss-website/sitemap.xml
