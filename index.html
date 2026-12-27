@@ -1125,6 +1125,194 @@ footer{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){.bar .in,.logo,.logo img,.mainnav a,.hcall,.hzettel{transition:none}}
 /* Gerichtskarte: auch Name/Beschreibung antippen öffnet die Zutaten */
 .fitem>div:first-of-type,#mittagsmenue .list li>div:first-of-type{cursor:pointer}
+
+/* ===== 27.12.: Giỏ hàng cân lại tỉ lệ — tiêu đề/nút phụ gọn, nội dung đơn to rõ;
+   Online bestellen có tóm tắt đơn ở trên form ===== */
+.drawer{width:min(440px,94vw)}
+.dhead{padding:12px 18px 0}
+.dhead h3{font-size:20px}
+.dtitle{gap:8px}
+.dtitle .carticon{width:22px;height:22px}
+.drawer .xbtn{width:38px;height:38px;font-size:20px}
+.drawer aside{padding:12px 18px 18px}
+#leer{font-size:15.5px;line-height:1.5}
+#leer .leerbtn{font-size:15px;padding:9px 16px;min-height:44px}
+#posten{margin:2px 0 0;padding:0;list-style:none}
+#posten li{background:#fffdf6;border:1px solid #e3c98d;border-radius:14px;padding:12px 13px;margin-bottom:10px}
+.crow{grid-template-columns:64px minmax(0,1fr) auto;gap:8px 12px;align-items:start}
+.cimg{width:64px;height:64px;border-radius:12px}
+.cimg.noimg{background-size:auto 34px}
+.cname{font-size:17px;line-height:1.3;color:#17392f}
+.ccode{display:inline-block;background:var(--wein);color:#fff;border-radius:5px;padding:1px 7px;font-size:12.5px;font-weight:800;vertical-align:2px;margin-right:2px}
+.cunit{font-size:14.5px;color:#5a6b63}
+.callog{font-size:13px}
+.cline{font-size:18px;font-weight:800;color:var(--wein);padding-top:2px}
+.cctl{gap:10px;margin-top:2px}
+.cctl .q button{width:40px;height:40px;font-size:20px}
+.cctl .q output{min-width:32px;font-size:17px}
+.cdel{font-size:13.5px;min-height:40px;padding:6px 2px}
+.cnote{font-size:15px;padding:9px 11px;border-radius:9px}
+#summe{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:2px solid var(--wein);margin-top:2px;padding:11px 2px 12px;font-size:16.5px;color:#17392f}
+#summe strong{font-size:23px;color:var(--wein)}
+#zacts{grid-template-columns:minmax(0,1fr) auto;gap:8px}
+#zacts #toCheckout{grid-column:1/-1;min-height:50px;font-size:16.5px;padding:12px 16px}
+#zacts a.btn.alt{grid-column:auto;min-height:42px;font-size:14.5px;padding:8px 12px}
+#zacts #leeren{min-height:42px;font-size:14.5px;padding:8px 14px}
+.cartfoot .hint{font-size:13px;margin-top:9px}
+/* Checkout: bỏ tiêu đề trùng với đầu drawer, khối gọi điện gọn lại */
+#checkout{gap:12px}
+#checkout .otitle{display:none}
+.zlink{font-size:14px;min-height:40px;padding:4px 0;text-align:left}
+#checkout .callfirst{padding:10px 13px;margin-bottom:2px;gap:8px 12px;border-radius:11px}
+#checkout .callfirst p{font-size:14px}
+#checkout .callfirst p b{font-size:15px}
+#checkout .callfirst .btn{font-size:15px;padding:9px 15px;min-height:42px}
+.ofield label,.olabel{font-size:14.5px;margin-bottom:5px}
+.ofield input,.ofield select{min-height:44px;padding:8px 12px}
+.ochips button{min-height:44px;font-size:15.5px}
+#ototal{font-size:16.5px;padding-top:10px}
+/* Tóm tắt đơn hàng trên form Online bestellen */
+.osum{background:#fffdf6;border:1.5px solid #dfc48c;border-radius:14px;padding:12px 14px 13px}
+.osumhead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.osum h5{margin:0;font-size:15.5px;color:var(--wein)}
+.osumedit{min-height:36px;flex:none}
+#osumList{list-style:none;margin:4px 0 0;padding:0}
+#osumList li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:6px 11px;align-items:start;padding:9px 0;border-top:1px dashed #e3c98d}
+#osumList li:first-child{border-top:0}
+.oimg{width:52px;height:52px;border-radius:10px;object-fit:cover;border:1px solid #dfc48c}
+.oimg.noimg{background:#f8f1de url(assets/logo.png) center/auto 28px no-repeat}
+.oname{font-size:16px;font-weight:700;line-height:1.3;color:#17392f}
+.ounit{display:block;font-size:13.5px;color:#5a6b63;margin-top:1px}
+.onote{display:block;font-size:13.5px;font-style:italic;color:#5a4632;margin-top:1px}
+.oline{font-size:16.5px;font-weight:800;color:var(--wein);white-space:nowrap;padding-top:2px}
+.octl{grid-column:2/-1;display:flex;align-items:center;gap:10px}
+.octl .q{display:inline-flex;align-items:center;gap:2px;border:1.5px solid var(--g);border-radius:99px;padding:2px}
+.octl .q button{width:34px;height:34px;border:0;border-radius:50%;background:var(--g);color:#fff;font-size:18px;line-height:1}
+.octl .q output{min-width:28px;text-align:center;font-weight:700;font-size:15.5px}
+#osumList li.osumempty{display:block;margin:6px 0 2px;font-size:15px;color:#5a4632;border-top:0}
+#summe[hidden],.osumtotal[hidden],#osumEdit[hidden]{display:none}
+.osumtotal{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:2px solid var(--wein);margin:4px 0 0;padding-top:10px;font-size:16.5px;font-weight:700;color:#17392f}
+.osumtotal strong{font-size:21px;color:var(--wein)}
+.osumtotal .odelivery{display:block;font-size:13px;font-weight:600;color:#5a6b63}
+@media(max-width:680px){
+ .drawer aside{padding:10px 14px 16px}
+ .dhead{padding:10px 14px 0}
+ .crow{grid-template-columns:56px minmax(0,1fr) auto;gap:7px 10px}
+ .cimg{width:56px;height:56px}
+ .cname{font-size:16.5px}
+ .cline{font-size:17px}
+ #osumList li{grid-template-columns:46px minmax(0,1fr) auto;gap:5px 9px}
+ .oimg{width:46px;height:46px}
+ .oname{font-size:15.5px}
+ .oline{font-size:16px}
+}
+
+/* ===== 27.12.: Drawer giỏ — danh sách món chiếm phần lớn chiều cao,
+   cuộn riêng; footer dính đáy thật gọn (tổng 1 hàng, CTA vừa phải,
+   Leeren/Anrufen nhỏ cùng hàng, lưu ý chữ nhỏ) ===== */
+.dhead{flex:none;padding:9px 16px 8px;border-bottom:1px solid #e3c98d}
+.dhead h3{font-size:19px}
+.drawer .xbtn{width:36px;height:36px;font-size:19px}
+.drawer aside{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;overflow:hidden;padding:0}
+#cartPanel{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+#cartPanel[hidden],#checkout[hidden]{display:none!important}
+#leer{margin:0;padding:18px 16px}
+#posten{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:10px 14px 12px;scrollbar-width:thin;scrollbar-color:#a97a24 #f3ecdc}
+#posten:empty{display:none}
+#posten li{padding:10px 11px;margin-bottom:8px;border-radius:12px}
+#posten li:last-child{margin-bottom:0}
+.crow{grid-template-columns:56px minmax(0,1fr) auto;grid-template-areas:"img info price" "img ctl ctl" "note note note";gap:6px 10px;align-items:start}
+.cimg{grid-area:img;width:56px;height:56px;border-radius:10px}
+.crow>span:nth-child(2){grid-area:info;min-width:0}
+.cname{font-size:15.5px;line-height:1.28}
+.ccode{font-size:12px;padding:1px 6px}
+.cunit{font-size:13px}
+.callog{font-size:12.5px}
+.cline{grid-area:price;font-size:16.5px;padding-top:1px}
+.cctl{grid-area:ctl;margin-top:0;gap:8px;align-items:center}
+.cctl .q{padding:1px}
+.cctl .q button{width:40px;height:40px;font-size:19px}
+.cctl .q output{min-width:30px;font-size:16px}
+.cdel{font-size:13px;min-height:40px;padding:6px 2px}
+.cnote{grid-area:note;height:36px;min-height:36px;padding:6px 10px;font-size:13.5px;border-radius:8px}
+/* Footer: cố định ở đáy drawer, không cuộn theo danh sách */
+.cartfoot{flex:none;position:static;margin:0;background:#fffaf0;border-top:1.5px solid #dfc48c;box-shadow:0 -6px 18px #7c142412;padding:8px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.cartfoot:has(>#zacts[hidden]){display:none}
+#summe{border-top:0;margin:0;padding:0 2px 7px;font-size:15px}
+#summe strong{font-size:20px;line-height:1.1}
+#zacts{grid-template-columns:auto minmax(0,1fr);gap:6px 8px;align-items:center}
+#zacts #toCheckout{grid-column:1/-1;min-height:46px;padding:10px 16px;font-size:16px;border-radius:10px}
+#zacts #leeren{justify-self:start;min-height:36px;padding:6px 8px;font-size:13.5px;background:none;border:0;border-radius:8px;color:#6b5844;text-decoration:underline;text-underline-offset:3px}
+#zacts #leeren:hover{background:#f3ecdc;color:var(--wein)}
+#zacts a.btn.alt{justify-self:end;min-height:36px;padding:7px 13px;font-size:13.5px;border-radius:99px;display:inline-flex;align-items:center}
+.cartfoot .hint{margin:5px 2px 0;font-size:12px;line-height:1.35;color:#6b5844}
+/* Online bestellen: form cuộn riêng trong drawer, tóm tắt đơn gọn */
+#checkout{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;align-content:start;gap:10px;padding:10px 14px calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+#backCart{min-height:36px;padding:4px 0}
+.osum{padding:10px 12px;border-radius:12px}
+.osum h5{font-size:15px}
+.osumedit{min-height:32px;font-size:13px}
+#osumList li{grid-template-columns:44px minmax(0,1fr) auto;grid-template-areas:"img info price" "img ctl ctl";gap:4px 10px;padding:7px 0;align-items:start}
+#osumList li>img,#osumList li>.oimg{grid-area:img}
+#osumList li>span:nth-child(2){grid-area:info;min-width:0}
+.oimg{width:44px;height:44px;border-radius:9px}
+.oname{font-size:15px;line-height:1.28}
+.ounit{font-size:12.5px}
+.onote{font-size:12.5px}
+.oline{grid-area:price;font-size:15.5px;padding-top:1px}
+.octl{grid-area:ctl;gap:8px}
+.octl .q{padding:1px}
+.octl .q button{width:36px;height:36px;font-size:17px}
+.octl .q output{min-width:28px;font-size:15px}
+.osumtotal{margin-top:2px;padding-top:8px;font-size:15px}
+.osumtotal strong{font-size:19px;line-height:1.1}
+#checkout .callfirst{padding:9px 12px;gap:6px 10px}
+#checkout .callfirst p{font-size:13.5px}
+#checkout .callfirst p b{font-size:14.5px}
+#checkout .callfirst .btn{font-size:14.5px;padding:8px 13px;min-height:40px}
+.ofield input,.ofield select{min-height:42px}
+.ochips button{min-height:42px}
+#ototal{font-size:15.5px;padding-top:8px;margin:0}
+.oacts .btn.wa{font-size:16px;padding:12px 16px;min-height:48px;border-radius:10px}
+#checkout .hint{margin:0;font-size:12.5px;line-height:1.4;color:#6b5844}
+@media(max-width:680px){
+ .drawer{padding-bottom:0}
+ /* Có món hoặc đang checkout: drawer cao hẳn để danh sách/form có chỗ;
+    giỏ trống thì chỉ cao vừa nội dung */
+ .drawer:has(#posten li),.drawer:has(#checkout:not([hidden])){height:92dvh;max-height:92dvh}
+ .dhead{padding:9px 14px 8px}
+ #posten{padding:10px 12px 12px}
+ .cartfoot{padding-inline:12px}
+ #checkout{padding-inline:12px}
+ .crow{grid-template-columns:48px minmax(0,1fr) auto;gap:6px 9px}
+ .cimg{width:48px;height:48px}
+ .cname{font-size:15px}
+ .cunit{font-size:12.5px}
+}
+/* ===== 27.12.: Footer giỏ thật gọn (~110–130px mobile): Zwischensumme + tổng
+   cùng hàng nút Online bestellen (44px), Leeren/Anrufen là 2 link chữ nhỏ
+   một hàng mỏng, lưu ý 11.5px, padding tối thiểu ===== */
+.cartfoot{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"summe cta" "leeren anrufen" "hint hint";column-gap:12px;row-gap:2px;align-items:center;padding:8px 14px calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+#zacts{display:contents}
+#zacts[hidden]{display:none}
+#summe{grid-area:summe;display:flex;flex-direction:column;align-items:flex-start;gap:0;margin:0;padding:0;font-size:12px;font-weight:600;line-height:1.15;color:#5a6b63}
+#summe strong{font-size:19px;line-height:1.15;color:var(--wein)}
+#zacts #toCheckout{grid-area:cta;min-width:0;min-height:44px;padding:8px 14px;font-size:15.5px;border-radius:10px}
+#zacts #leeren{grid-area:leeren;justify-self:start;min-height:28px;padding:4px 2px;font-size:13px}
+#zacts a.btn.alt{grid-area:anrufen;justify-self:end;min-height:28px;padding:4px 2px;font-size:13px;font-weight:700;color:var(--g);background:none;border:0;border-radius:0;text-decoration:underline;text-underline-offset:3px}
+#zacts a.btn.alt:hover{background:none;color:var(--wein)}
+.cartfoot .hint{grid-area:hint;margin:0;font-size:11.5px;line-height:1.3;color:#6b5844}
+/* Checkout: tổng tiền cùng hàng nút WhatsApp, lưu ý nhỏ như footer giỏ */
+.ofoot{display:flex;align-items:center;gap:12px;border-top:1.5px solid var(--wein);padding-top:9px}
+#ototal{flex:none;display:flex;flex-direction:column;gap:0;margin:0;padding:0;border-top:0;font-size:12px;font-weight:600;line-height:1.15;color:#5a6b63}
+#ototal strong{font-size:19px;line-height:1.15;color:var(--wein)}
+#ototal .odelivery{font-size:11.5px;font-weight:600;color:#5a6b63}
+.oacts{flex:1 1 auto;min-width:0}
+.oacts .btn.wa{display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;font-size:15.5px;border-radius:10px}
+#checkout .hint{font-size:11.5px;line-height:1.3}
+.osumtotal{padding-top:7px;font-size:14.5px}
+.osumtotal strong{font-size:18px}
+@media(max-width:680px){.cartfoot{padding-inline:12px}}
 </style><noscript><style>.view[hidden],.panel[hidden]{display:block!important}.mainnav,.crumbrow{display:none}
 </style></noscript></head><body>
 <header class="bar"><div class="in">
@@ -1261,6 +1449,7 @@ footer{position:relative;z-index:1}
 <div id="zacts" hidden><button type="button" class="btn" id="toCheckout">Online bestellen →</button><button type="button" id="leeren">Leeren</button><a class="btn alt" data-ev="click_call" data-pos="warenkorb" href="tel:+4973514749292">Anrufen: 07351 4749292</a></div><p class="hint">Ihre Bestellung ist erst nach unserer Bestätigung per WhatsApp oder Telefon verbindlich.</p></div></div>
 <div id="checkout" hidden>
 <button type="button" class="zlink" id="backCart">← Zurück zum Warenkorb</button>
+<section class="osum" id="osum" aria-label="Ihre Bestellung"><div class="osumhead"><h5 id="osumTitle">Ihre Bestellung</h5><button type="button" class="zlink osumedit" id="osumEdit">Mengen ändern</button></div><ul id="osumList"></ul><p class="osumtotal" id="osumTotal"></p></section>
 <h4 class="otitle">Online bestellen</h4><div class="callfirst"><p><b>Lieber direkt anrufen?</b>Bestellung auch telefonisch – ohne Formular.</p><a class="btn" href="tel:+4973514749292">☎ 07351 4749292</a></div>
 <div class="ofield"><span class="olabel">Abholung oder Lieferung?</span><div class="ochips" role="group" aria-label="Abholung oder Lieferung">
 <button type="button" data-mode="Abholung" aria-pressed="true">Abholung</button>
@@ -1275,10 +1464,9 @@ footer{position:relative;z-index:1}
 <button type="button" data-pay="Bar" aria-pressed="true">Bar</button>
 <button type="button" data-pay="Karte" aria-pressed="false">Karte</button></div></div>
 <div class="ofield"><label for="onote">Allergie / Anmerkung <span class="opt">optional</span></label><input id="onote" type="text" placeholder="z. B. Erdnussallergie, nicht scharf …"></div>
-<p id="ototal"></p>
-<div class="oacts">
+<div class="ofoot"><p id="ototal"></p><div class="oacts">
 <a class="btn wa" id="owa" href="https://api.whatsapp.com/send?phone=4917652815265">Per WhatsApp bestellen</a>
-</div>
+</div></div>
 <p class="wamsg" id="owaMsg" role="status" aria-live="polite"></p>
 <p class="hint">Ihre Bestellung ist erst nach unserer Bestätigung per WhatsApp oder Telefon verbindlich.</p>
 </div>
@@ -1826,6 +2014,8 @@ window.PhiI18n = (() => {
     viewCart: ['Warenkorb ansehen', 'View cart', 'Xem giỏ hàng'],
     cartStatus: ['{0} im Warenkorb, Zwischensumme {1}', '{0} in your cart, subtotal {1}', '{0} trong giỏ hàng, tạm tính {1}'],
     checkoutTitle: ['Online bestellen', 'Order online', 'Đặt món online'],
+    orderSummary: ['Ihre Bestellung', 'Your order', 'Đơn hàng của bạn'],
+    editCart: ['Mengen ändern', 'Change quantities', 'Sửa số lượng'],
     errCartEmpty: ['Ihr Warenkorb ist leer.', 'Your cart is empty.', 'Giỏ hàng của bạn đang trống.'],
     errName: ['Bitte geben Sie Ihren Namen an.', 'Please enter your name.', 'Vui lòng nhập tên của bạn.'],
     errPhone: ['Bitte geben Sie eine gültige Telefonnummer an.', 'Please enter a valid phone number.', 'Vui lòng nhập số điện thoại hợp lệ.'],
@@ -2323,6 +2513,7 @@ if ($('mittagsmenue')) {
   const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const label = c => (/^[A-Z]+\d/.test(c) ? c + ' ' : '') + D[c].name;
   const labelUI = c => (/^[A-Z]+\d/.test(c) ? c + ' ' : '') + PhiI18n.dishName(D[c].name);
+  const nameHTML = c => (/^[A-Z]+\d/.test(c) ? '<span class="ccode">' + esc(c) + '</span> ' : '') + esc(PhiI18n.dishName(D[c].name));
   const sum = () => Object.keys(z).reduce((a, c) => a + z[c] * D[c].price, 0);
   const count = () => Object.keys(z).reduce((a, c) => a + z[c], 0);
   /* Mengen-Steuerung (+/-) auf jedem Gericht */
@@ -2344,7 +2535,7 @@ if ($('mittagsmenue')) {
   let prevCount;
   const draw = () => {
     const k = Object.keys(z), n = count();
-    $('posten').innerHTML = k.map(c => '<li><div class="crow">' + (DIMG[c] ? '<img class="cimg" src="' + DIMG[c] + '" alt="">' : '<span class="cimg noimg" aria-hidden="true"></span>') + '<span><span class="cname">' + esc(labelUI(c)) + '</span><br><span class="cunit">' + euro(+D[c].price) + ' ' + PhiI18n.t('perPiece') + '</span>' + ((window.ALLERGENE_BY_CODE[c] || []).length ? '<br><span class="callog">' + PhiI18n.t('allergenShort') + ' ' + window.ALLERGENE_BY_CODE[c].join(' · ') + '</span>' : '') + '</span>' +
+    $('posten').innerHTML = k.map(c => '<li><div class="crow">' + (DIMG[c] ? '<img class="cimg" src="' + DIMG[c] + '" alt="">' : '<span class="cimg noimg" aria-hidden="true"></span>') + '<span><span class="cname">' + nameHTML(c) + '</span><br><span class="cunit">' + euro(+D[c].price) + ' ' + PhiI18n.t('perPiece') + '</span>' + ((window.ALLERGENE_BY_CODE[c] || []).length ? ' <span class="callog">· ' + PhiI18n.t('allergenShort') + ' ' + window.ALLERGENE_BY_CODE[c].join(' · ') + '</span>' : '') + '</span>' +
       '<span class="cline">' + euro(z[c] * D[c].price) + '</span>' +
       '<span class="cctl"><span class="q"><button type="button" data-c="' + c + '" data-n="-1" aria-label="' + esc(PhiI18n.t('less', labelUI(c))) + '">−</button><output>' + z[c] + '</output><button type="button" data-c="' + c + '" data-n="1" aria-label="' + esc(PhiI18n.t('more', labelUI(c))) + '">+</button></span>' +
       '<button type="button" class="cdel" data-del="' + c + '">' + PhiI18n.t('remove') + '</button></span>' +
@@ -2364,7 +2555,7 @@ if ($('mittagsmenue')) {
     document.body.classList.toggle('has-cart', n > 0);
     if (changed && $('cartLive')) $('cartLive').textContent = PhiI18n.t('cartStatus', itemsTxt, euro(sum()));
     prevCount = n;
-    $('summe').textContent = PhiI18n.t('subtotal') + ': ' + euro(sum());
+    $('summe').innerHTML = '<span>' + PhiI18n.t('subtotal') + '</span><strong>' + euro(sum()) + '</strong>';
     itemRows.forEach(r => { const q = z[r.dataset.code] || 0; r.classList.toggle('incart', q > 0); if (r._add) { r._add.hidden = q > 0; r._step.hidden = !q; r._out.textContent = q; } });
     buildOrder();
   };
@@ -2420,7 +2611,24 @@ if ($('mittagsmenue')) {
     order.whatsapp = window.waLink(order.text);
     order.mailto = 'mailto:phiimbiss1407@gmail.com?subject=' + encodeURIComponent('Online-Bestellung – ' + name + ', ' + order.mode + ', ' + euro(sum())) + '&body=' + encodeURIComponent(order.text);
     $('owa').href = order.whatsapp;
-    $('ototal').textContent = PhiI18n.t('subtotal') + ': ' + euro(sum()) + (order.mode === 'Lieferung' ? PhiI18n.t('plusDelivery') : '');
+    $('ototal').innerHTML = '<span>' + PhiI18n.t('subtotal') + '</span><strong>' + euro(sum()) + '</strong>' + (order.mode === 'Lieferung' ? '<span class="odelivery">' + PhiI18n.t('plusDelivery').replace(/^ \+ /, '+ ') + '</span>' : '');
+    renderSummary();
+  }
+  function renderSummary() {
+    const k = Object.keys(z), n = count();
+    $('osum').setAttribute('aria-label', PhiI18n.t('orderSummary'));
+    $('osumTitle').textContent = PhiI18n.t('orderSummary') + (n ? ' · ' + (n === 1 ? PhiI18n.t('cartItemsOne') : PhiI18n.t('cartItems', n)) : '');
+    $('osumEdit').textContent = PhiI18n.t('editCart');
+    $('osumEdit').hidden = !n;
+    $('osumList').innerHTML = n ? k.map(c => '<li>' + (DIMG[c] ? '<img class="oimg" src="' + DIMG[c] + '" alt="">' : '<span class="oimg noimg" aria-hidden="true"></span>') +
+      '<span><span class="oname">' + nameHTML(c) + '</span>' +
+      '<span class="ounit">' + z[c] + ' × ' + euro(+D[c].price) + '</span>' +
+      (notes[c] && notes[c].trim() ? '<span class="onote">' + PhiI18n.t('noteLabel') + ': ' + esc(notes[c].trim()) + '</span>' : '') + '</span>' +
+      '<span class="oline">' + euro(z[c] * D[c].price) + '</span>' +
+      '<span class="octl"><span class="q"><button type="button" data-oc="' + c + '" data-on="-1" aria-label="' + esc(PhiI18n.t('less', labelUI(c))) + '">−</button><output aria-label="' + PhiI18n.t('qty') + '">' + z[c] + '</output><button type="button" data-oc="' + c + '" data-on="1" aria-label="' + esc(PhiI18n.t('more', labelUI(c))) + '">+</button></span></span></li>').join('')
+      : '<li class="osumempty">' + PhiI18n.t('errCartEmpty') + '</li>';
+    $('osumTotal').hidden = !n;
+    $('osumTotal').innerHTML = '<span>' + PhiI18n.t('subtotal') + (order.mode === 'Lieferung' ? '<span class="odelivery">' + PhiI18n.t('plusDelivery').replace(/^ \+ /, '+ ') + '</span>' : '') + '</span><strong>' + euro(sum()) + '</strong>';
   }
   function orderErr(id, msg, input) {
     const e = $(id); e.textContent = msg || ''; e.hidden = !msg;
@@ -2468,6 +2676,13 @@ if ($('mittagsmenue')) {
   const showCheckout = () => { refreshTimes(); buildOrder(); $('cartPanel').hidden = true; $('checkout').hidden = false; $('zt').textContent = PhiI18n.t('checkoutTitle'); };
   $('toCheckout').addEventListener('click', showCheckout);
   $('backCart').addEventListener('click', showCart);
+  $('osumEdit').addEventListener('click', showCart);
+  $('osumList').addEventListener('click', e => {
+    const b = e.target.closest('button[data-oc]'); if (!b) return;
+    add(b.dataset.oc, +b.dataset.on);
+    const f = document.querySelector('#osumList [data-oc="' + b.dataset.oc + '"][data-on="' + b.dataset.on + '"]');
+    if (f) f.focus({ preventScroll: true });
+  });
   window.PhiCart = { get items() { return { ...z }; }, get notes() { return { ...notes }; }, count, total: sum, order, showCart, showCheckout };
   /* Sprachwechsel: dynamische Teile neu zeichnen, Zustand bleibt */
   PhiI18n.onChange(() => {
